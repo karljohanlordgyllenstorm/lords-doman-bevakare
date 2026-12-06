@@ -1,5 +1,126 @@
 {
-    "updated_at": "2026-12-06 10:38:21",
-    "total_count": 0,
-    "domains": []
+    "updated_at": "2026-12-06 10:45:41",
+    "total_count": 15,
+    "domains": [
+        {
+            "domain": "www.clinique.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "bdb.visionproject.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "db.visionproject.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "totalanbud.no",
+            "tld": ".no",
+            "country_code": "NO",
+            "country_name": "Norge",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.totalanbud.no",
+            "tld": ".no",
+            "country_code": "NO",
+            "country_name": "Norge",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.aquatuning.no",
+            "tld": ".no",
+            "country_code": "NO",
+            "country_name": "Norge",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.servicecenter.bayer.dk",
+            "tld": ".dk",
+            "country_code": "DK",
+            "country_name": "Danmark",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.philips-shop.dk",
+            "tld": ".dk",
+            "country_code": "DK",
+            "country_name": "Danmark",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "pokalbutikken.dk",
+            "tld": ".dk",
+            "country_code": "DK",
+            "country_name": "Danmark",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "staging.cfg.adidas.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "staging.shop.miteam.adidas.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.philips-shop.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.clinique.at",
+            "tld": ".at",
+            "country_code": "AT",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.clinique.co.at",
+            "tld": ".at",
+            "country_code": "AT",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.allposters.at",
+            "tld": ".at",
+            "country_code": "AT",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        }
+    ]
 }
