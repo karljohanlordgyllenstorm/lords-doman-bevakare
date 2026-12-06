@@ -1,33 +1,9 @@
 {
-    "updated_at": "2026-12-06 11:12:35",
-    "total_count": 5,
+    "updated_at": "2026-12-06 11:25:39",
+    "total_count": 18,
     "domains": [
         {
-            "domain": "example.se",
-            "tld": ".se",
-            "country_code": "SE",
-            "country_name": "Sverige",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "domain.no",
-            "tld": ".no",
-            "country_code": "NO",
-            "country_name": "Norge",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "test.dk",
-            "tld": ".dk",
-            "country_code": "DK",
-            "country_name": "Danmark",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "site.fi",
+            "domain": "staging.cfg.adidas.fi",
             "tld": ".fi",
             "country_code": "FI",
             "country_name": "Finland",
@@ -35,10 +11,138 @@
             "date": "2026-12-06"
         },
         {
-            "domain": "portal.de",
+            "domain": "staging.shop.miteam.adidas.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.clinique.de",
             "tld": ".de",
             "country_code": "DE",
             "country_name": "Tyskland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "1a-ssl.smarterbusiness.de",
+            "tld": ".de",
+            "country_code": "DE",
+            "country_name": "Tyskland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "olirav.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "sutlers.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.clinique.nl",
+            "tld": ".nl",
+            "country_code": "NL",
+            "country_name": "Nederländerna",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "servicedesk.webr.nl",
+            "tld": ".nl",
+            "country_code": "NL",
+            "country_name": "Nederländerna",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.shop.deierebuttek.lu",
+            "tld": ".lu",
+            "country_code": "LU",
+            "country_name": "Luxemburg",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.corporatecredits.lu",
+            "tld": ".lu",
+            "country_code": "LU",
+            "country_name": "Luxemburg",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "m.regus.es",
+            "tld": ".es",
+            "country_code": "ES",
+            "country_name": "Spanien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.clinique.es",
+            "tld": ".es",
+            "country_code": "ES",
+            "country_name": "Spanien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "ppg-valkor.lt",
+            "tld": ".lt",
+            "country_code": "LT",
+            "country_name": "Litauen",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.ppg-valkor.lt",
+            "tld": ".lt",
+            "country_code": "LT",
+            "country_name": "Litauen",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "mycloud.ee",
+            "tld": ".ee",
+            "country_code": "EE",
+            "country_name": "Estland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.mycloud.ee",
+            "tld": ".ee",
+            "country_code": "EE",
+            "country_name": "Estland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.clinique.ca",
+            "tld": ".ca",
+            "country_code": "CA",
+            "country_name": "Kanada",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "mfasoccer.ca",
+            "tld": ".ca",
+            "country_code": "CA",
+            "country_name": "Kanada",
             "status": "Verifierad",
             "date": "2026-12-06"
         }
