@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Hämta kod
-        uses: actions/checkout@v4  # Uppdaterad från v3 till v4
+        uses: actions/checkout@v4
 
       - name: Starta Python
-        uses: actions/setup-python@v5  # Uppdaterad från v4 till v5
+        uses: actions/setup-python@v5
         with:
           python-version: '3.10'
 
