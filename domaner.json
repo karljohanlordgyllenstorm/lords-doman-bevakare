@@ -1,9 +1,17 @@
 {
-    "updated_at": "2026-12-06 10:50:34",
-    "total_count": 9,
+    "updated_at": "2026-12-06 11:12:35",
+    "total_count": 5,
     "domains": [
         {
-            "domain": "totalanbud.no",
+            "domain": "example.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "domain.no",
             "tld": ".no",
             "country_code": "NO",
             "country_name": "Norge",
@@ -11,66 +19,26 @@
             "date": "2026-12-06"
         },
         {
-            "domain": "www.totalanbud.no",
-            "tld": ".no",
-            "country_code": "NO",
-            "country_name": "Norge",
+            "domain": "test.dk",
+            "tld": ".dk",
+            "country_code": "DK",
+            "country_name": "Danmark",
             "status": "Verifierad",
             "date": "2026-12-06"
         },
         {
-            "domain": "www.aquatuning.no",
-            "tld": ".no",
-            "country_code": "NO",
-            "country_name": "Norge",
+            "domain": "site.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
             "status": "Verifierad",
             "date": "2026-12-06"
         },
         {
-            "domain": "mail.google.com",
-            "tld": ".com",
-            "country_code": "GLOBAL",
-            "country_name": "Global (.com)",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "recipecontest.kelloggsnutrition.com",
-            "tld": ".com",
-            "country_code": "GLOBAL",
-            "country_name": "Global (.com)",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "secure.zx14ninjaforum.com",
-            "tld": ".com",
-            "country_code": "GLOBAL",
-            "country_name": "Global (.com)",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "ipdeck.net",
-            "tld": ".net",
-            "country_code": "GLOBAL",
-            "country_name": "Global (.net)",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "www.ipdeck.net",
-            "tld": ".net",
-            "country_code": "GLOBAL",
-            "country_name": "Global (.net)",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "www.gotorussia.net",
-            "tld": ".net",
-            "country_code": "GLOBAL",
-            "country_name": "Global (.net)",
+            "domain": "portal.de",
+            "tld": ".de",
+            "country_code": "DE",
+            "country_name": "Tyskland",
             "status": "Verifierad",
             "date": "2026-12-06"
         }
