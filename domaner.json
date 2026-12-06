@@ -1,0 +1,406 @@
+{
+    "updated_at": "2026-12-06 10:31:18",
+    "total_count": 50,
+    "domains": [
+        {
+            "domain": "www.clinique.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "bdb.visionproject.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "db.visionproject.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "metro.visionproject.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "m.visionproject.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "support.visionproject.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "test.visionproject.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "visionproject.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.visionproject.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.sunsilk.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "staging.cfg.adidas.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "staging.shop.miteam.adidas.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.philips-shop.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.aquatuning.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "sinunkoti.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.sinunkoti.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "emobilescan.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "secure.tvtrip.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.intraship-dhl.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.tietohallintomalli.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.clinique.at",
+            "tld": ".at",
+            "country_code": "ÖS",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.clinique.co.at",
+            "tld": ".at",
+            "country_code": "ÖS",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.allposters.at",
+            "tld": ".at",
+            "country_code": "ÖS",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.toshiba.at",
+            "tld": ".at",
+            "country_code": "ÖS",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "stefan@reisenb.at",
+            "tld": ".at",
+            "country_code": "ÖS",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "eauth@softsys.co.at",
+            "tld": ".at",
+            "country_code": "ÖS",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.automotive-aftermarket.at",
+            "tld": ".at",
+            "country_code": "ÖS",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.bmw.at",
+            "tld": ".at",
+            "country_code": "ÖS",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "c.madlener@lustenau.at",
+            "tld": ".at",
+            "country_code": "ÖS",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "lustenau.at",
+            "tld": ".at",
+            "country_code": "ÖS",
+            "country_name": "Österrike",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "noiz.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.noiz.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "broesme.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "foti.broesme.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.broesme.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "blog.itcc.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.blog.itcc.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.findemployment.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "less.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.less.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "olirav.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "sutlers.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.sutlers.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "uclansuelections.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.uclansuelections.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.clinique.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.cliniqueformen.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "xtreme-riders.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "careerpathgm.nhs.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        },
+        {
+            "domain": "www.careerpathgm.nhs.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2026-12-06"
+        }
+    ]
+}
