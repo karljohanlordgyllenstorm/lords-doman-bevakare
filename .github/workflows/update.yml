@@ -2,8 +2,8 @@ name: Uppdatera domaner varje dygn
 
 on:
   schedule:
-    - cron: '0 3 * * *' # Körs varje natt kl 03:00 UTC
-  workflow_dispatch: # Gör att du kan köra den manuellt när som helst
+    - cron: '0 3 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Hämta kod
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4  # Uppdaterad från v3 till v4
 
       - name: Starta Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5  # Uppdaterad från v4 till v5
         with:
           python-version: '3.10'
 
