@@ -1,31 +1,7 @@
 {
-    "updated_at": "2026-12-06 10:45:41",
-    "total_count": 15,
+    "updated_at": "2026-12-06 10:50:34",
+    "total_count": 9,
     "domains": [
-        {
-            "domain": "www.clinique.se",
-            "tld": ".se",
-            "country_code": "SE",
-            "country_name": "Sverige",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "bdb.visionproject.se",
-            "tld": ".se",
-            "country_code": "SE",
-            "country_name": "Sverige",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "db.visionproject.se",
-            "tld": ".se",
-            "country_code": "SE",
-            "country_name": "Sverige",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
         {
             "domain": "totalanbud.no",
             "tld": ".no",
@@ -51,74 +27,50 @@
             "date": "2026-12-06"
         },
         {
-            "domain": "www.servicecenter.bayer.dk",
-            "tld": ".dk",
-            "country_code": "DK",
-            "country_name": "Danmark",
+            "domain": "mail.google.com",
+            "tld": ".com",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.com)",
             "status": "Verifierad",
             "date": "2026-12-06"
         },
         {
-            "domain": "www.philips-shop.dk",
-            "tld": ".dk",
-            "country_code": "DK",
-            "country_name": "Danmark",
+            "domain": "recipecontest.kelloggsnutrition.com",
+            "tld": ".com",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.com)",
             "status": "Verifierad",
             "date": "2026-12-06"
         },
         {
-            "domain": "pokalbutikken.dk",
-            "tld": ".dk",
-            "country_code": "DK",
-            "country_name": "Danmark",
+            "domain": "secure.zx14ninjaforum.com",
+            "tld": ".com",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.com)",
             "status": "Verifierad",
             "date": "2026-12-06"
         },
         {
-            "domain": "staging.cfg.adidas.fi",
-            "tld": ".fi",
-            "country_code": "FI",
-            "country_name": "Finland",
+            "domain": "ipdeck.net",
+            "tld": ".net",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.net)",
             "status": "Verifierad",
             "date": "2026-12-06"
         },
         {
-            "domain": "staging.shop.miteam.adidas.fi",
-            "tld": ".fi",
-            "country_code": "FI",
-            "country_name": "Finland",
+            "domain": "www.ipdeck.net",
+            "tld": ".net",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.net)",
             "status": "Verifierad",
             "date": "2026-12-06"
         },
         {
-            "domain": "www.philips-shop.fi",
-            "tld": ".fi",
-            "country_code": "FI",
-            "country_name": "Finland",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "www.clinique.at",
-            "tld": ".at",
-            "country_code": "AT",
-            "country_name": "Österrike",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "www.clinique.co.at",
-            "tld": ".at",
-            "country_code": "AT",
-            "country_name": "Österrike",
-            "status": "Verifierad",
-            "date": "2026-12-06"
-        },
-        {
-            "domain": "www.allposters.at",
-            "tld": ".at",
-            "country_code": "AT",
-            "country_name": "Österrike",
+            "domain": "www.gotorussia.net",
+            "tld": ".net",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.net)",
             "status": "Verifierad",
             "date": "2026-12-06"
         }
