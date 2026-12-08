@@ -1,14 +1,30 @@
 {
-    "updated_at": "2026-12-07 13:08:25",
-    "total_count": 12,
+    "updated_at": "2026-12-08 14:14:44",
+    "total_count": 16,
     "domains": [
+        {
+            "domain": "www.jomalone.ch",
+            "tld": ".ch",
+            "country_code": "CH",
+            "country_name": "Schweiz",
+            "status": "Verifierad",
+            "date": "2026-12-08"
+        },
+        {
+            "domain": "www.clinique-ch.ch",
+            "tld": ".ch",
+            "country_code": "CH",
+            "country_name": "Schweiz",
+            "status": "Verifierad",
+            "date": "2026-12-08"
+        },
         {
             "domain": "noiz.li",
             "tld": ".li",
             "country_code": "LI",
             "country_name": "Liechtenstein",
             "status": "Verifierad",
-            "date": "2026-12-07"
+            "date": "2026-12-08"
         },
         {
             "domain": "www.noiz.li",
@@ -16,7 +32,7 @@
             "country_code": "LI",
             "country_name": "Liechtenstein",
             "status": "Verifierad",
-            "date": "2026-12-07"
+            "date": "2026-12-08"
         },
         {
             "domain": "olirav.co.uk",
@@ -24,7 +40,7 @@
             "country_code": "GB",
             "country_name": "Storbritannien",
             "status": "Verifierad",
-            "date": "2026-12-07"
+            "date": "2026-12-08"
         },
         {
             "domain": "sutlers.co.uk",
@@ -32,7 +48,23 @@
             "country_code": "GB",
             "country_name": "Storbritannien",
             "status": "Verifierad",
-            "date": "2026-12-07"
+            "date": "2026-12-08"
+        },
+        {
+            "domain": "cloud.forsis.fr",
+            "tld": ".fr",
+            "country_code": "FR",
+            "country_name": "Frankrike",
+            "status": "Verifierad",
+            "date": "2026-12-08"
+        },
+        {
+            "domain": "www.cloud.forsis.fr",
+            "tld": ".fr",
+            "country_code": "FR",
+            "country_name": "Frankrike",
+            "status": "Verifierad",
+            "date": "2026-12-08"
         },
         {
             "domain": "www.shop.deierebuttek.lu",
@@ -40,7 +72,7 @@
             "country_code": "LU",
             "country_name": "Luxemburg",
             "status": "Verifierad",
-            "date": "2026-12-07"
+            "date": "2026-12-08"
         },
         {
             "domain": "www.corporatecredits.lu",
@@ -48,23 +80,7 @@
             "country_code": "LU",
             "country_name": "Luxemburg",
             "status": "Verifierad",
-            "date": "2026-12-07"
-        },
-        {
-            "domain": "www.trenirussia.it",
-            "tld": ".it",
-            "country_code": "IT",
-            "country_name": "Italien",
-            "status": "Verifierad",
-            "date": "2026-12-07"
-        },
-        {
-            "domain": "www.cliniqueitaly.it",
-            "tld": ".it",
-            "country_code": "IT",
-            "country_name": "Italien",
-            "status": "Verifierad",
-            "date": "2026-12-07"
+            "date": "2026-12-08"
         },
         {
             "domain": "mailer.enterprize-it.gr",
@@ -72,7 +88,7 @@
             "country_code": "GR",
             "country_name": "Grekland",
             "status": "Verifierad",
-            "date": "2026-12-07"
+            "date": "2026-12-08"
         },
         {
             "domain": "secure.aegeanoil.gr",
@@ -80,23 +96,39 @@
             "country_code": "GR",
             "country_name": "Grekland",
             "status": "Verifierad",
-            "date": "2026-12-07"
+            "date": "2026-12-08"
         },
         {
-            "domain": "mail.s4t.sk",
-            "tld": ".sk",
-            "country_code": "SK",
-            "country_name": "Slovakien",
+            "domain": "it.ushare.mapy.interia.pl",
+            "tld": ".pl",
+            "country_code": "PL",
+            "country_name": "Polen",
             "status": "Verifierad",
-            "date": "2026-12-07"
+            "date": "2026-12-08"
         },
         {
-            "domain": "easypay.sk",
-            "tld": ".sk",
-            "country_code": "SK",
-            "country_name": "Slovakien",
+            "domain": "stg.ushare.mapy.interia.pl",
+            "tld": ".pl",
+            "country_code": "PL",
+            "country_name": "Polen",
             "status": "Verifierad",
-            "date": "2026-12-07"
+            "date": "2026-12-08"
+        },
+        {
+            "domain": "ipdeck.net",
+            "tld": ".net",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.net)",
+            "status": "Verifierad",
+            "date": "2026-12-08"
+        },
+        {
+            "domain": "www.ipdeck.net",
+            "tld": ".net",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.net)",
+            "status": "Verifierad",
+            "date": "2026-12-08"
         }
     ]
 }
