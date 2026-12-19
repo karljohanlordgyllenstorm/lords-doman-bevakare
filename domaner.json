@@ -1,118 +1,22 @@
 {
-    "updated_at": "2026-12-18 09:27:19",
-    "total_count": 16,
+    "updated_at": "2026-12-19 09:05:38",
+    "total_count": 4,
     "domains": [
         {
-            "domain": "www.clinique.de",
-            "tld": ".de",
-            "country_code": "DE",
-            "country_name": "Tyskland",
+            "domain": "noiz.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
             "status": "Verifierad",
-            "date": "2026-12-18"
+            "date": "2026-12-19"
         },
         {
-            "domain": "1a-ssl.smarterbusiness.de",
-            "tld": ".de",
-            "country_code": "DE",
-            "country_name": "Tyskland",
+            "domain": "www.noiz.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
             "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "olirav.co.uk",
-            "tld": ".uk",
-            "country_code": "GB",
-            "country_name": "Storbritannien",
-            "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "sutlers.co.uk",
-            "tld": ".uk",
-            "country_code": "GB",
-            "country_name": "Storbritannien",
-            "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "cloud.forsis.fr",
-            "tld": ".fr",
-            "country_code": "FR",
-            "country_name": "Frankrike",
-            "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "www.cloud.forsis.fr",
-            "tld": ".fr",
-            "country_code": "FR",
-            "country_name": "Frankrike",
-            "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "www.clinique.nl",
-            "tld": ".nl",
-            "country_code": "NL",
-            "country_name": "Nederländerna",
-            "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "servicedesk.webr.nl",
-            "tld": ".nl",
-            "country_code": "NL",
-            "country_name": "Nederländerna",
-            "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "www.shop.deierebuttek.lu",
-            "tld": ".lu",
-            "country_code": "LU",
-            "country_name": "Luxemburg",
-            "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "www.corporatecredits.lu",
-            "tld": ".lu",
-            "country_code": "LU",
-            "country_name": "Luxemburg",
-            "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "www.trenirussia.it",
-            "tld": ".it",
-            "country_code": "IT",
-            "country_name": "Italien",
-            "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "www.cliniqueitaly.it",
-            "tld": ".it",
-            "country_code": "IT",
-            "country_name": "Italien",
-            "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "it.ushare.mapy.interia.pl",
-            "tld": ".pl",
-            "country_code": "PL",
-            "country_name": "Polen",
-            "status": "Verifierad",
-            "date": "2026-12-18"
-        },
-        {
-            "domain": "stg.ushare.mapy.interia.pl",
-            "tld": ".pl",
-            "country_code": "PL",
-            "country_name": "Polen",
-            "status": "Verifierad",
-            "date": "2026-12-18"
+            "date": "2026-12-19"
         },
         {
             "domain": "ppg-valkor.lt",
@@ -120,7 +24,7 @@
             "country_code": "LT",
             "country_name": "Litauen",
             "status": "Verifierad",
-            "date": "2026-12-18"
+            "date": "2026-12-19"
         },
         {
             "domain": "www.ppg-valkor.lt",
@@ -128,7 +32,7 @@
             "country_code": "LT",
             "country_name": "Litauen",
             "status": "Verifierad",
-            "date": "2026-12-18"
+            "date": "2026-12-19"
         }
     ]
 }
