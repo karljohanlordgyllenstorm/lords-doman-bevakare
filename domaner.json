@@ -1,30 +1,14 @@
 {
-    "updated_at": "2026-12-21 10:25:38",
-    "total_count": 18,
+    "updated_at": "2026-12-22 10:04:10",
+    "total_count": 8,
     "domains": [
-        {
-            "domain": "www.clinique.de",
-            "tld": ".de",
-            "country_code": "DE",
-            "country_name": "Tyskland",
-            "status": "Verifierad",
-            "date": "2026-12-21"
-        },
-        {
-            "domain": "1a-ssl.smarterbusiness.de",
-            "tld": ".de",
-            "country_code": "DE",
-            "country_name": "Tyskland",
-            "status": "Verifierad",
-            "date": "2026-12-21"
-        },
         {
             "domain": "www.clinique.at",
             "tld": ".at",
             "country_code": "AT",
             "country_name": "Österrike",
             "status": "Verifierad",
-            "date": "2026-12-21"
+            "date": "2026-12-22"
         },
         {
             "domain": "www.clinique.co.at",
@@ -32,87 +16,39 @@
             "country_code": "AT",
             "country_name": "Österrike",
             "status": "Verifierad",
-            "date": "2026-12-21"
+            "date": "2026-12-22"
         },
         {
-            "domain": "cloud.forsis.fr",
-            "tld": ".fr",
-            "country_code": "FR",
-            "country_name": "Frankrike",
+            "domain": "ppg-valkor.lt",
+            "tld": ".lt",
+            "country_code": "LT",
+            "country_name": "Litauen",
             "status": "Verifierad",
-            "date": "2026-12-21"
+            "date": "2026-12-22"
         },
         {
-            "domain": "www.cloud.forsis.fr",
-            "tld": ".fr",
-            "country_code": "FR",
-            "country_name": "Frankrike",
+            "domain": "www.ppg-valkor.lt",
+            "tld": ".lt",
+            "country_code": "LT",
+            "country_name": "Litauen",
             "status": "Verifierad",
-            "date": "2026-12-21"
+            "date": "2026-12-22"
         },
         {
-            "domain": "www.clinique.nl",
-            "tld": ".nl",
-            "country_code": "NL",
-            "country_name": "Nederländerna",
+            "domain": "mycloud.ee",
+            "tld": ".ee",
+            "country_code": "EE",
+            "country_name": "Estland",
             "status": "Verifierad",
-            "date": "2026-12-21"
+            "date": "2026-12-22"
         },
         {
-            "domain": "servicedesk.webr.nl",
-            "tld": ".nl",
-            "country_code": "NL",
-            "country_name": "Nederländerna",
+            "domain": "www.mycloud.ee",
+            "tld": ".ee",
+            "country_code": "EE",
+            "country_name": "Estland",
             "status": "Verifierad",
-            "date": "2026-12-21"
-        },
-        {
-            "domain": "www.shop.deierebuttek.lu",
-            "tld": ".lu",
-            "country_code": "LU",
-            "country_name": "Luxemburg",
-            "status": "Verifierad",
-            "date": "2026-12-21"
-        },
-        {
-            "domain": "www.corporatecredits.lu",
-            "tld": ".lu",
-            "country_code": "LU",
-            "country_name": "Luxemburg",
-            "status": "Verifierad",
-            "date": "2026-12-21"
-        },
-        {
-            "domain": "www.trenirussia.it",
-            "tld": ".it",
-            "country_code": "IT",
-            "country_name": "Italien",
-            "status": "Verifierad",
-            "date": "2026-12-21"
-        },
-        {
-            "domain": "www.cliniqueitaly.it",
-            "tld": ".it",
-            "country_code": "IT",
-            "country_name": "Italien",
-            "status": "Verifierad",
-            "date": "2026-12-21"
-        },
-        {
-            "domain": "it.ushare.mapy.interia.pl",
-            "tld": ".pl",
-            "country_code": "PL",
-            "country_name": "Polen",
-            "status": "Verifierad",
-            "date": "2026-12-21"
-        },
-        {
-            "domain": "stg.ushare.mapy.interia.pl",
-            "tld": ".pl",
-            "country_code": "PL",
-            "country_name": "Polen",
-            "status": "Verifierad",
-            "date": "2026-12-21"
+            "date": "2026-12-22"
         },
         {
             "domain": "secure.accuprint.us",
@@ -120,7 +56,7 @@
             "country_code": "US",
             "country_name": "USA",
             "status": "Verifierad",
-            "date": "2026-12-21"
+            "date": "2026-12-22"
         },
         {
             "domain": "autodiscover.ci.southgate.mi.us",
@@ -128,23 +64,7 @@
             "country_code": "US",
             "country_name": "USA",
             "status": "Verifierad",
-            "date": "2026-12-21"
-        },
-        {
-            "domain": "ipdeck.net",
-            "tld": ".net",
-            "country_code": "GLOBAL",
-            "country_name": "Global (.net)",
-            "status": "Verifierad",
-            "date": "2026-12-21"
-        },
-        {
-            "domain": "www.ipdeck.net",
-            "tld": ".net",
-            "country_code": "GLOBAL",
-            "country_name": "Global (.net)",
-            "status": "Verifierad",
-            "date": "2026-12-21"
+            "date": "2026-12-22"
         }
     ]
 }
