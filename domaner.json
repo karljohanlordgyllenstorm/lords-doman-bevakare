@@ -1,70 +1,38 @@
 {
-    "updated_at": "2026-12-22 10:04:10",
-    "total_count": 8,
+    "updated_at": "2026-12-23 09:51:17",
+    "total_count": 4,
     "domains": [
         {
-            "domain": "www.clinique.at",
-            "tld": ".at",
-            "country_code": "AT",
-            "country_name": "Österrike",
+            "domain": "cloud.forsis.fr",
+            "tld": ".fr",
+            "country_code": "FR",
+            "country_name": "Frankrike",
             "status": "Verifierad",
-            "date": "2026-12-22"
+            "date": "2026-12-23"
         },
         {
-            "domain": "www.clinique.co.at",
-            "tld": ".at",
-            "country_code": "AT",
-            "country_name": "Österrike",
+            "domain": "www.cloud.forsis.fr",
+            "tld": ".fr",
+            "country_code": "FR",
+            "country_name": "Frankrike",
             "status": "Verifierad",
-            "date": "2026-12-22"
+            "date": "2026-12-23"
         },
         {
-            "domain": "ppg-valkor.lt",
-            "tld": ".lt",
-            "country_code": "LT",
-            "country_name": "Litauen",
+            "domain": "mail.s4t.sk",
+            "tld": ".sk",
+            "country_code": "SK",
+            "country_name": "Slovakien",
             "status": "Verifierad",
-            "date": "2026-12-22"
+            "date": "2026-12-23"
         },
         {
-            "domain": "www.ppg-valkor.lt",
-            "tld": ".lt",
-            "country_code": "LT",
-            "country_name": "Litauen",
+            "domain": "easypay.sk",
+            "tld": ".sk",
+            "country_code": "SK",
+            "country_name": "Slovakien",
             "status": "Verifierad",
-            "date": "2026-12-22"
-        },
-        {
-            "domain": "mycloud.ee",
-            "tld": ".ee",
-            "country_code": "EE",
-            "country_name": "Estland",
-            "status": "Verifierad",
-            "date": "2026-12-22"
-        },
-        {
-            "domain": "www.mycloud.ee",
-            "tld": ".ee",
-            "country_code": "EE",
-            "country_name": "Estland",
-            "status": "Verifierad",
-            "date": "2026-12-22"
-        },
-        {
-            "domain": "secure.accuprint.us",
-            "tld": ".us",
-            "country_code": "US",
-            "country_name": "USA",
-            "status": "Verifierad",
-            "date": "2026-12-22"
-        },
-        {
-            "domain": "autodiscover.ci.southgate.mi.us",
-            "tld": ".us",
-            "country_code": "US",
-            "country_name": "USA",
-            "status": "Verifierad",
-            "date": "2026-12-22"
+            "date": "2026-12-23"
         }
     ]
 }
