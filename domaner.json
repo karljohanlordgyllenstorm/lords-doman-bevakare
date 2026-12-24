@@ -1,38 +1,38 @@
 {
-    "updated_at": "2026-12-23 09:51:17",
+    "updated_at": "2026-12-24 10:07:12",
     "total_count": 4,
     "domains": [
         {
-            "domain": "cloud.forsis.fr",
-            "tld": ".fr",
-            "country_code": "FR",
-            "country_name": "Frankrike",
+            "domain": "olirav.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
             "status": "Verifierad",
-            "date": "2026-12-23"
+            "date": "2026-12-24"
         },
         {
-            "domain": "www.cloud.forsis.fr",
-            "tld": ".fr",
-            "country_code": "FR",
-            "country_name": "Frankrike",
+            "domain": "sutlers.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
             "status": "Verifierad",
-            "date": "2026-12-23"
+            "date": "2026-12-24"
         },
         {
-            "domain": "mail.s4t.sk",
-            "tld": ".sk",
-            "country_code": "SK",
-            "country_name": "Slovakien",
+            "domain": "secure.accuprint.us",
+            "tld": ".us",
+            "country_code": "US",
+            "country_name": "USA",
             "status": "Verifierad",
-            "date": "2026-12-23"
+            "date": "2026-12-24"
         },
         {
-            "domain": "easypay.sk",
-            "tld": ".sk",
-            "country_code": "SK",
-            "country_name": "Slovakien",
+            "domain": "autodiscover.ci.southgate.mi.us",
+            "tld": ".us",
+            "country_code": "US",
+            "country_name": "USA",
             "status": "Verifierad",
-            "date": "2026-12-23"
+            "date": "2026-12-24"
         }
     ]
 }
