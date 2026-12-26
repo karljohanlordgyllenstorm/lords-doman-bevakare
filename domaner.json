@@ -1,54 +1,38 @@
 {
-    "updated_at": "2026-12-25 10:13:44",
-    "total_count": 6,
+    "updated_at": "2026-12-26 09:44:44",
+    "total_count": 4,
     "domains": [
         {
-            "domain": "www.axnspin.si",
-            "tld": ".si",
-            "country_code": "SI",
-            "country_name": "Slovenien",
+            "domain": "www.jomalone.ch",
+            "tld": ".ch",
+            "country_code": "CH",
+            "country_name": "Schweiz",
             "status": "Verifierad",
-            "date": "2026-12-25"
+            "date": "2026-12-26"
         },
         {
-            "domain": "liveactive.si",
-            "tld": ".si",
-            "country_code": "SI",
-            "country_name": "Slovenien",
+            "domain": "www.clinique-ch.ch",
+            "tld": ".ch",
+            "country_code": "CH",
+            "country_name": "Schweiz",
             "status": "Verifierad",
-            "date": "2026-12-25"
+            "date": "2026-12-26"
         },
         {
-            "domain": "mail.google.com",
-            "tld": ".com",
+            "domain": "ipdeck.net",
+            "tld": ".net",
             "country_code": "GLOBAL",
-            "country_name": "Global (.com)",
+            "country_name": "Global (.net)",
             "status": "Verifierad",
-            "date": "2026-12-25"
+            "date": "2026-12-26"
         },
         {
-            "domain": "recipecontest.kelloggsnutrition.com",
-            "tld": ".com",
+            "domain": "www.ipdeck.net",
+            "tld": ".net",
             "country_code": "GLOBAL",
-            "country_name": "Global (.com)",
+            "country_name": "Global (.net)",
             "status": "Verifierad",
-            "date": "2026-12-25"
-        },
-        {
-            "domain": "taigame.org",
-            "tld": ".org",
-            "country_code": "GLOBAL",
-            "country_name": "Global (.org)",
-            "status": "Verifierad",
-            "date": "2026-12-25"
-        },
-        {
-            "domain": "www.taigame.org",
-            "tld": ".org",
-            "country_code": "GLOBAL",
-            "country_name": "Global (.org)",
-            "status": "Verifierad",
-            "date": "2026-12-25"
+            "date": "2026-12-26"
         }
     ]
 }
