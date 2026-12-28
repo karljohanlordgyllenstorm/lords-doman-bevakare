@@ -1,38 +1,38 @@
 {
-    "updated_at": "2026-12-27 10:04:38",
+    "updated_at": "2026-12-28 11:11:58",
     "total_count": 4,
     "domains": [
         {
-            "domain": "m.regus.es",
-            "tld": ".es",
-            "country_code": "ES",
-            "country_name": "Spanien",
+            "domain": "www.jomalone.ch",
+            "tld": ".ch",
+            "country_code": "CH",
+            "country_name": "Schweiz",
             "status": "Verifierad",
-            "date": "2026-12-27"
+            "date": "2026-12-28"
         },
         {
-            "domain": "www.clinique.es",
-            "tld": ".es",
-            "country_code": "ES",
-            "country_name": "Spanien",
+            "domain": "www.clinique-ch.ch",
+            "tld": ".ch",
+            "country_code": "CH",
+            "country_name": "Schweiz",
             "status": "Verifierad",
-            "date": "2026-12-27"
+            "date": "2026-12-28"
         },
         {
-            "domain": "www.axnspin.si",
-            "tld": ".si",
-            "country_code": "SI",
-            "country_name": "Slovenien",
+            "domain": "olirav.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
             "status": "Verifierad",
-            "date": "2026-12-27"
+            "date": "2026-12-28"
         },
         {
-            "domain": "liveactive.si",
-            "tld": ".si",
-            "country_code": "SI",
-            "country_name": "Slovenien",
+            "domain": "sutlers.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
             "status": "Verifierad",
-            "date": "2026-12-27"
+            "date": "2026-12-28"
         }
     ]
 }
