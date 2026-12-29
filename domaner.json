@@ -1,22 +1,22 @@
 {
-    "updated_at": "2026-12-28 11:11:58",
-    "total_count": 4,
+    "updated_at": "2026-12-29 10:47:14",
+    "total_count": 6,
     "domains": [
         {
-            "domain": "www.jomalone.ch",
-            "tld": ".ch",
-            "country_code": "CH",
-            "country_name": "Schweiz",
+            "domain": "www.clinique.at",
+            "tld": ".at",
+            "country_code": "AT",
+            "country_name": "Österrike",
             "status": "Verifierad",
-            "date": "2026-12-28"
+            "date": "2026-12-29"
         },
         {
-            "domain": "www.clinique-ch.ch",
-            "tld": ".ch",
-            "country_code": "CH",
-            "country_name": "Schweiz",
+            "domain": "www.clinique.co.at",
+            "tld": ".at",
+            "country_code": "AT",
+            "country_name": "Österrike",
             "status": "Verifierad",
-            "date": "2026-12-28"
+            "date": "2026-12-29"
         },
         {
             "domain": "olirav.co.uk",
@@ -24,7 +24,7 @@
             "country_code": "GB",
             "country_name": "Storbritannien",
             "status": "Verifierad",
-            "date": "2026-12-28"
+            "date": "2026-12-29"
         },
         {
             "domain": "sutlers.co.uk",
@@ -32,7 +32,23 @@
             "country_code": "GB",
             "country_name": "Storbritannien",
             "status": "Verifierad",
-            "date": "2026-12-28"
+            "date": "2026-12-29"
+        },
+        {
+            "domain": "it.ushare.mapy.interia.pl",
+            "tld": ".pl",
+            "country_code": "PL",
+            "country_name": "Polen",
+            "status": "Verifierad",
+            "date": "2026-12-29"
+        },
+        {
+            "domain": "stg.ushare.mapy.interia.pl",
+            "tld": ".pl",
+            "country_code": "PL",
+            "country_name": "Polen",
+            "status": "Verifierad",
+            "date": "2026-12-29"
         }
     ]
 }
