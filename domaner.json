@@ -1,54 +1,102 @@
 {
-    "updated_at": "2026-12-29 10:47:14",
-    "total_count": 6,
+    "updated_at": "2026-12-30 10:34:31",
+    "total_count": 12,
     "domains": [
         {
-            "domain": "www.clinique.at",
-            "tld": ".at",
-            "country_code": "AT",
-            "country_name": "Österrike",
+            "domain": "www.trenirussia.it",
+            "tld": ".it",
+            "country_code": "IT",
+            "country_name": "Italien",
             "status": "Verifierad",
-            "date": "2026-12-29"
+            "date": "2026-12-30"
         },
         {
-            "domain": "www.clinique.co.at",
-            "tld": ".at",
-            "country_code": "AT",
-            "country_name": "Österrike",
+            "domain": "www.cliniqueitaly.it",
+            "tld": ".it",
+            "country_code": "IT",
+            "country_name": "Italien",
             "status": "Verifierad",
-            "date": "2026-12-29"
+            "date": "2026-12-30"
         },
         {
-            "domain": "olirav.co.uk",
-            "tld": ".uk",
-            "country_code": "GB",
-            "country_name": "Storbritannien",
+            "domain": "m.regus.es",
+            "tld": ".es",
+            "country_code": "ES",
+            "country_name": "Spanien",
             "status": "Verifierad",
-            "date": "2026-12-29"
+            "date": "2026-12-30"
         },
         {
-            "domain": "sutlers.co.uk",
-            "tld": ".uk",
-            "country_code": "GB",
-            "country_name": "Storbritannien",
+            "domain": "www.clinique.es",
+            "tld": ".es",
+            "country_code": "ES",
+            "country_name": "Spanien",
             "status": "Verifierad",
-            "date": "2026-12-29"
+            "date": "2026-12-30"
         },
         {
-            "domain": "it.ushare.mapy.interia.pl",
-            "tld": ".pl",
-            "country_code": "PL",
-            "country_name": "Polen",
+            "domain": "mailer.enterprize-it.gr",
+            "tld": ".gr",
+            "country_code": "GR",
+            "country_name": "Grekland",
             "status": "Verifierad",
-            "date": "2026-12-29"
+            "date": "2026-12-30"
         },
         {
-            "domain": "stg.ushare.mapy.interia.pl",
-            "tld": ".pl",
-            "country_code": "PL",
-            "country_name": "Polen",
+            "domain": "secure.aegeanoil.gr",
+            "tld": ".gr",
+            "country_code": "GR",
+            "country_name": "Grekland",
             "status": "Verifierad",
-            "date": "2026-12-29"
+            "date": "2026-12-30"
+        },
+        {
+            "domain": "mycloud.ee",
+            "tld": ".ee",
+            "country_code": "EE",
+            "country_name": "Estland",
+            "status": "Verifierad",
+            "date": "2026-12-30"
+        },
+        {
+            "domain": "www.mycloud.ee",
+            "tld": ".ee",
+            "country_code": "EE",
+            "country_name": "Estland",
+            "status": "Verifierad",
+            "date": "2026-12-30"
+        },
+        {
+            "domain": "mail.s4t.sk",
+            "tld": ".sk",
+            "country_code": "SK",
+            "country_name": "Slovakien",
+            "status": "Verifierad",
+            "date": "2026-12-30"
+        },
+        {
+            "domain": "easypay.sk",
+            "tld": ".sk",
+            "country_code": "SK",
+            "country_name": "Slovakien",
+            "status": "Verifierad",
+            "date": "2026-12-30"
+        },
+        {
+            "domain": "ipdeck.net",
+            "tld": ".net",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.net)",
+            "status": "Verifierad",
+            "date": "2026-12-30"
+        },
+        {
+            "domain": "www.ipdeck.net",
+            "tld": ".net",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.net)",
+            "status": "Verifierad",
+            "date": "2026-12-30"
         }
     ]
 }
