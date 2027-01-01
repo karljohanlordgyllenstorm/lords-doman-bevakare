@@ -1,14 +1,30 @@
 {
-    "updated_at": "2026-12-31 10:34:36",
-    "total_count": 12,
+    "updated_at": "2027-01-01 10:57:18",
+    "total_count": 46,
     "domains": [
+        {
+            "domain": "www.clinique.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "bdb.visionproject.se",
+            "tld": ".se",
+            "country_code": "SE",
+            "country_name": "Sverige",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
         {
             "domain": "totalanbud.no",
             "tld": ".no",
             "country_code": "NO",
             "country_name": "Norge",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
         },
         {
             "domain": "www.totalanbud.no",
@@ -16,7 +32,71 @@
             "country_code": "NO",
             "country_name": "Norge",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.servicecenter.bayer.dk",
+            "tld": ".dk",
+            "country_code": "DK",
+            "country_name": "Danmark",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.philips-shop.dk",
+            "tld": ".dk",
+            "country_code": "DK",
+            "country_name": "Danmark",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "staging.cfg.adidas.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "staging.shop.miteam.adidas.fi",
+            "tld": ".fi",
+            "country_code": "FI",
+            "country_name": "Finland",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.clinique.de",
+            "tld": ".de",
+            "country_code": "DE",
+            "country_name": "Tyskland",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "1a-ssl.smarterbusiness.de",
+            "tld": ".de",
+            "country_code": "DE",
+            "country_name": "Tyskland",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.jomalone.ch",
+            "tld": ".ch",
+            "country_code": "CH",
+            "country_name": "Schweiz",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.clinique-ch.ch",
+            "tld": ".ch",
+            "country_code": "CH",
+            "country_name": "Schweiz",
+            "status": "Verifierad",
+            "date": "2027-01-01"
         },
         {
             "domain": "www.clinique.at",
@@ -24,7 +104,7 @@
             "country_code": "AT",
             "country_name": "Österrike",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
         },
         {
             "domain": "www.clinique.co.at",
@@ -32,7 +112,55 @@
             "country_code": "AT",
             "country_name": "Österrike",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "noiz.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.noiz.li",
+            "tld": ".li",
+            "country_code": "LI",
+            "country_name": "Liechtenstein",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "olirav.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "sutlers.co.uk",
+            "tld": ".uk",
+            "country_code": "GB",
+            "country_name": "Storbritannien",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "cloud.forsis.fr",
+            "tld": ".fr",
+            "country_code": "FR",
+            "country_name": "Frankrike",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.cloud.forsis.fr",
+            "tld": ".fr",
+            "country_code": "FR",
+            "country_name": "Frankrike",
+            "status": "Verifierad",
+            "date": "2027-01-01"
         },
         {
             "domain": "www.trenirussia.it",
@@ -40,7 +168,7 @@
             "country_code": "IT",
             "country_name": "Italien",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
         },
         {
             "domain": "www.cliniqueitaly.it",
@@ -48,7 +176,39 @@
             "country_code": "IT",
             "country_name": "Italien",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "m.regus.es",
+            "tld": ".es",
+            "country_code": "ES",
+            "country_name": "Spanien",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.clinique.es",
+            "tld": ".es",
+            "country_code": "ES",
+            "country_name": "Spanien",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "mailer.enterprize-it.gr",
+            "tld": ".gr",
+            "country_code": "GR",
+            "country_name": "Grekland",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "secure.aegeanoil.gr",
+            "tld": ".gr",
+            "country_code": "GR",
+            "country_name": "Grekland",
+            "status": "Verifierad",
+            "date": "2027-01-01"
         },
         {
             "domain": "it.ushare.mapy.interia.pl",
@@ -56,7 +216,7 @@
             "country_code": "PL",
             "country_name": "Polen",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
         },
         {
             "domain": "stg.ushare.mapy.interia.pl",
@@ -64,7 +224,39 @@
             "country_code": "PL",
             "country_name": "Polen",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "ppg-valkor.lt",
+            "tld": ".lt",
+            "country_code": "LT",
+            "country_name": "Litauen",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.ppg-valkor.lt",
+            "tld": ".lt",
+            "country_code": "LT",
+            "country_name": "Litauen",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "mycloud.ee",
+            "tld": ".ee",
+            "country_code": "EE",
+            "country_name": "Estland",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.mycloud.ee",
+            "tld": ".ee",
+            "country_code": "EE",
+            "country_name": "Estland",
+            "status": "Verifierad",
+            "date": "2027-01-01"
         },
         {
             "domain": "www.axnspin.si",
@@ -72,7 +264,7 @@
             "country_code": "SI",
             "country_name": "Slovenien",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
         },
         {
             "domain": "liveactive.si",
@@ -80,7 +272,7 @@
             "country_code": "SI",
             "country_name": "Slovenien",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
         },
         {
             "domain": "mail.s4t.sk",
@@ -88,7 +280,7 @@
             "country_code": "SK",
             "country_name": "Slovakien",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
         },
         {
             "domain": "easypay.sk",
@@ -96,7 +288,87 @@
             "country_code": "SK",
             "country_name": "Slovakien",
             "status": "Verifierad",
-            "date": "2026-12-31"
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "secure.accuprint.us",
+            "tld": ".us",
+            "country_code": "US",
+            "country_name": "USA",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "autodiscover.ci.southgate.mi.us",
+            "tld": ".us",
+            "country_code": "US",
+            "country_name": "USA",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.clinique.ca",
+            "tld": ".ca",
+            "country_code": "CA",
+            "country_name": "Kanada",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "mfasoccer.ca",
+            "tld": ".ca",
+            "country_code": "CA",
+            "country_name": "Kanada",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "mail.google.com",
+            "tld": ".com",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.com)",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "recipecontest.kelloggsnutrition.com",
+            "tld": ".com",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.com)",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "ipdeck.net",
+            "tld": ".net",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.net)",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.ipdeck.net",
+            "tld": ".net",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.net)",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "taigame.org",
+            "tld": ".org",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.org)",
+            "status": "Verifierad",
+            "date": "2027-01-01"
+        },
+        {
+            "domain": "www.taigame.org",
+            "tld": ".org",
+            "country_code": "GLOBAL",
+            "country_name": "Global (.org)",
+            "status": "Verifierad",
+            "date": "2027-01-01"
         }
     ]
 }
